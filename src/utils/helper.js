@@ -169,10 +169,4 @@ export const FOOTER_LINKS = [
   },
 ];
 
-export const KIDE_AGE = [
-  {
-    image: "/assets/kide1.webp",
-    heading: "The Code Learning Blog: For Kids, Teens, and Adults",
-    para: "Technology is shaping the world around us, and coding has become one of the most valuable skills to learn in the modern age. Whether you're a curious child exploring computers for the first time, a teenager preparing for future opportunities, or an adult looking to expand your skill set, coding offers endless possibilities for creativity, problem-solving, and career growth.",
-  },
-];
+
